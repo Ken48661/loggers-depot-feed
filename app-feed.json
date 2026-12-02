@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-01T23:57",
+    "updated":  "2026-12-02T00:12",
     "restaurant":  {
                        "name":  "Loggers Depot",
                        "tagline":  "Food \u0026 Spirits",
@@ -732,20 +732,20 @@
                                   }
                               ],
                    "source":  "G:\\Dropbox\\Loggers\\Jay\u0027s\\Entertainment Schedule.docx",
-                   "updated":  "2026-12-01",
+                   "updated":  "2026-12-02",
                    "note":  "Live music and special events at Loggers Depot. Cover charge free for listed acoustic shows unless noted - tip your server and performers."
                },
     "specials":  {
                      "found":  false,
-                     "date":  "2026-12-01",
-                     "date_label":  "Tuesday, December 1, 2026",
+                     "date":  "2026-12-02",
+                     "date_label":  "Wednesday, December 2, 2026",
                      "soup":  null,
                      "footer":  "DELIVERY STARTS @ 9 AM",
                      "items":  [
 
                                ],
                      "source_file":  null,
-                     "generated":  "2026-12-01T23:57",
-                     "error":  "No specials document found for 2026-12-01"
+                     "generated":  "2026-12-02T00:12",
+                     "error":  "No specials document found for 2026-12-02"
                  }
 }
