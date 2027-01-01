@@ -1,5 +1,5 @@
 {
-    "updated":  "2026-12-31T23:57",
+    "updated":  "2027-01-01T00:12",
     "restaurant":  {
                        "name":  "Loggers Depot",
                        "tagline":  "Food \u0026 Spirits",
@@ -632,8 +632,8 @@
     "events":  {
                    "events":  [
                                   {
-                                      "id":  "2026-10-30-halloween-costume-party",
-                                      "date":  "2026-10-30",
+                                      "id":  "2027-10-30-halloween-costume-party",
+                                      "date":  "2027-10-30",
                                       "title":  "Halloween Costume Party",
                                       "subtitle":  null,
                                       "description":  "Halloween Costume Party",
@@ -641,8 +641,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-11-05-taylor-perry",
-                                      "date":  "2026-11-05",
+                                      "id":  "2027-11-05-taylor-perry",
+                                      "date":  "2027-11-05",
                                       "title":  "Taylor Perry",
                                       "subtitle":  null,
                                       "description":  "Taylor Perry",
@@ -650,8 +650,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-11-07-veterans-benefit-fundraiser",
-                                      "date":  "2026-11-07",
+                                      "id":  "2027-11-07-veterans-benefit-fundraiser",
+                                      "date":  "2027-11-07",
                                       "title":  "Veterans Benefit Fundraiser",
                                       "subtitle":  null,
                                       "description":  "Veterans Benefit Fundraiser",
@@ -659,8 +659,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-11-12-karaoke-by-ez-entertainment",
-                                      "date":  "2026-11-12",
+                                      "id":  "2027-11-12-karaoke-by-ez-entertainment",
+                                      "date":  "2027-11-12",
                                       "title":  "Karaoke by EZ-Entertainment",
                                       "subtitle":  null,
                                       "description":  "Karaoke by EZ-Entertainment",
@@ -668,8 +668,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-11-14-dan-meadows",
-                                      "date":  "2026-11-14",
+                                      "id":  "2027-11-14-dan-meadows",
+                                      "date":  "2027-11-14",
                                       "title":  "Dan Meadows",
                                       "subtitle":  null,
                                       "description":  "Dan Meadows",
@@ -677,8 +677,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-11-21-ethan-deming",
-                                      "date":  "2026-11-21",
+                                      "id":  "2027-11-21-ethan-deming",
+                                      "date":  "2027-11-21",
                                       "title":  "Ethan Deming",
                                       "subtitle":  null,
                                       "description":  "Ethan Deming",
@@ -686,8 +686,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-11-28-kat-wil",
-                                      "date":  "2026-11-28",
+                                      "id":  "2027-11-28-kat-wil",
+                                      "date":  "2027-11-28",
                                       "title":  "Kat \u0026 Wil",
                                       "subtitle":  null,
                                       "description":  "Kat \u0026 Wil",
@@ -695,8 +695,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-12-05-art-wine-walk-starts-5pm",
-                                      "date":  "2026-12-05",
+                                      "id":  "2027-12-05-art-wine-walk-starts-5pm",
+                                      "date":  "2027-12-05",
                                       "title":  "Art \u0026 Wine Walk Starts @5pm",
                                       "subtitle":  null,
                                       "description":  "Art \u0026 Wine Walk Starts @5pm",
@@ -704,8 +704,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-12-10-karaoke-by-ez-entertainment",
-                                      "date":  "2026-12-10",
+                                      "id":  "2027-12-10-karaoke-by-ez-entertainment",
+                                      "date":  "2027-12-10",
                                       "title":  "Karaoke by EZ Entertainment",
                                       "subtitle":  null,
                                       "description":  "Karaoke by EZ Entertainment",
@@ -713,8 +713,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-12-12-candy-cane-lane-all-day",
-                                      "date":  "2026-12-12",
+                                      "id":  "2027-12-12-candy-cane-lane-all-day",
+                                      "date":  "2027-12-12",
                                       "title":  "Candy Cane Lane All Day",
                                       "subtitle":  null,
                                       "description":  "Candy Cane Lane All Day",
@@ -722,8 +722,8 @@
                                       "type":  "event"
                                   },
                                   {
-                                      "id":  "2026-12-19-brain-mccosky",
-                                      "date":  "2026-12-19",
+                                      "id":  "2027-12-19-brain-mccosky",
+                                      "date":  "2027-12-19",
                                       "title":  "Brain McCosky",
                                       "subtitle":  null,
                                       "description":  "Brain McCosky",
@@ -732,20 +732,73 @@
                                   }
                               ],
                    "source":  "G:\\Dropbox\\Loggers\\Jay\u0027s\\Entertainment Schedule.docx",
-                   "updated":  "2026-12-31",
+                   "updated":  "2027-01-01",
                    "note":  "Live music and special events at Loggers Depot. Cover charge free for listed acoustic shows unless noted - tip your server and performers."
                },
     "specials":  {
-                     "found":  false,
-                     "date":  "2026-12-31",
-                     "date_label":  "Thursday, December 31, 2026",
-                     "soup":  null,
-                     "footer":  "DELIVERY STARTS @ 9 AM",
+                     "found":  true,
+                     "date":  "2027-01-01",
+                     "date_label":  "Friday, January 1st, 2026",
+                     "soup":  "Clam Chowder or Homemade Chili",
+                     "footer":  "All Prices Listed reflect a 3% CASH DISCOUNT / DELIVERY STARTS @ 9 AM",
                      "items":  [
+                                   {
+                                       "name":  "Huge 3 Egg Omelet stuffed with Hand Carved Corned Beef, Diced White Onions, Hashbrowns and Swiss Cheese Choice of Toast and Choice of Meat: 2- Sausage Links or 2 – Slices of Applewood Bacon",
+                                       "price":  "13.99",
+                                       "half_price":  null,
+                                       "description":  "Our Signature Fish and Chips Three Pieces of Center Cut Atlantic Cod, dipped in our Signature Batter and Deep-Fried. Served with our Homemade Coleslaw, Homemade Tater Sauce and our Ultimate Crisp Crinkle Cut Fries",
+                                       "flags":  [
 
+                                                 ]
+                                   },
+                                   {
+                                       "name":  "Available in Baked or Lemon Steamed $16.99 Extra piece",
+                                       "price":  "5",
+                                       "half_price":  null,
+                                       "description":  "Boston Dogs",
+                                       "flags":  [
+
+                                                 ]
+                                   },
+                                   {
+                                       "name":  "2 - Hot Dogs with Grilled Onions \u0026 Sauerkraut, Yellow Mustard and Sweet Relish Served with our Ultimate Crisp Crinkle Cut Fries",
+                                       "price":  "10.99",
+                                       "half_price":  null,
+                                       "description":  "New Orleans Chicken \u0026 Shrimp",
+                                       "flags":  [
+
+                                                 ]
+                                   },
+                                   {
+                                       "name":  "Cajun Seasoned Grilled Chicken and 8 Cajun Seasoned Grilled Shrimp and Sautéed Colored Peppers on a Bed of White Rice",
+                                       "price":  "16.99",
+                                       "half_price":  null,
+                                       "description":  "",
+                                       "flags":  [
+
+                                                 ]
+                                   },
+                                   {
+                                       "name":  "Basket of Deep-Fried Pickle Spears",
+                                       "price":  "9.99",
+                                       "half_price":  null,
+                                       "description":  "Dessert",
+                                       "flags":  [
+
+                                                 ]
+                                   },
+                                   {
+                                       "name":  "Please ask your server what yummy treat we have today",
+                                       "price":  "7.99",
+                                       "half_price":  null,
+                                       "description":  "",
+                                       "flags":  [
+
+                                                 ]
+                                   }
                                ],
-                     "source_file":  null,
-                     "generated":  "2026-12-31T23:57",
-                     "error":  "No specials document found for 2026-12-31"
+                     "source_file":  "Friday January 1st, 2027.docx",
+                     "generated":  "2027-01-01T00:12",
+                     "error":  null
                  }
 }
